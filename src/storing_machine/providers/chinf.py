@@ -26,7 +26,7 @@ def respond(messages=None, instructions=None, **kwargs):
         "X-Api-Key": api_key,
         "X-CI-Model-Lock": True,
         "Anthropic-Version": "2023-06-01",
-        "User-Agent": "Name-of-the-Machine"
+        "User-Agent": "Storing-Machine"
     }
 
     # Receive the instruction
